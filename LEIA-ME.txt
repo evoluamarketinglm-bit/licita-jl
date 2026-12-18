@@ -1,0 +1,11 @@
+LICITA IA — PRÉVIA VISUAL
+
+1. Extraia todos os arquivos do ZIP para uma pasta.
+2. Abra index.html no Chrome, Edge ou outro navegador moderno.
+3. Navegue pelo menu, faça buscas (ex.: merenda escolar, MA, informática), aplique filtros e salve oportunidades.
+
+Não precisa instalar Node, Python ou configurar Supabase. Não há SQL, backend, API, chaves, cadastro real ou serviço de pagamento.
+
+Todos os editais, valores e datas são fictícios, embora os nomes de municípios sejam reais. Nenhum arquivo é enviado, nenhuma IA é chamada, e não há mensagens ou notificações externas. Os planos são ilustrativos. Favoritos usam armazenamento local do navegador quando permitido; alertas, documentos e chat são apenas simulações em memória.
+
+Arquivos: index.html (estrutura), style.css (layout responsivo), app.js (interações simuladas).
